@@ -1,0 +1,61 @@
+# Python
+app/**/__pycache__/
+app/**/*.py[cod]
+app/**/*$py.class
+app/**/.env
+app/**/.env.*
+app/**/.venv/
+app/**/venv/
+app/**/ENV/
+app/**/build/
+app/**/dist/
+app/**/.eggs/
+app/**/*.egg-info/
+app/**/.python-version
+app/**/.pytest_cache/
+app/**/.coverage*
+app/**/.hypothesis/
+app/**/.mypy_cache/
+app/**/.ruff_cache/
+app/**/.tox/
+app/**/.ipynb_checkpoints/
+
+# Node/JS tooling
+app/**/node_modules/
+app/**/npm-debug.log*
+app/**/yarn-debug.log*
+app/**/yarn-error.log*
+
+# Terraform
+infrastructure/terraform/.terraform/
+infrastructure/terraform/*.tfstate
+infrastructure/terraform/*.tfstate.*
+infrastructure/terraform/crash.log
+infrastructure/terraform/crash.*.log
+infrastructure/terraform/override.tf
+infrastructure/terraform/override.tf.json
+infrastructure/terraform/*.override.tf
+infrastructure/terraform/*.override.tf.json
+infrastructure/terraform/terraform.tfvars
+infrastructure/terraform/terraform.tfvars.json
+infrastructure/terraform/.terraform.rc
+infrastructure/terraform/terraform.rc
+
+# Pulumi
+infrastructure/pulumi/.pulumi/
+infrastructure/pulumi/*.pulumi.log
+infrastructure/pulumi/.pulumi.history
+
+# AWS SAM / CloudFormation packaging artifacts
+infrastructure/cfn/.aws-sam/
+infrastructure/cfn/.packaged-template.yaml
+infrastructure/cfn/packaged-template.yaml
+
+# Editors/OS
+*.swp
+*.swo
+*.orig
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
